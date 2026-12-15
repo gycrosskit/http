@@ -3,7 +3,7 @@
 ===/Users/guoyang/.codex/worktrees/aoci-http/http/===
 .gitattributes[FC4T]: F:强制文本检出为 LF，保持 AOCI 字节指纹跨平台一致 | R:- | A:- | S:二进制仍由 Git 自动识别
 .gitignore[FC4T]: F:隔离构建缓存、归档与本机 Codex 连接配置 | R:- | A:- | S:本机 MCP 配置还须由 AOCI Scope 单独排除
-AGENTS.md[SW7S]: F:约束 HTTP 组件边界、受控验证与 AOCI 认知维护 | R:code:docs/开发与验证.md | A:- | S:索引语义由模型依据真实证据创作，完整交付与 Challenge 分别验收
+AGENTS.md[SW7T]: F:按任务选择 HTTP 契约与调用方检查，约束 SDK 验证、公开消费和 AOCI 增量维护 | R:code:docs/开发与验证.md | A:- | S:公开消费要求已发布制品。轻量检查不能取代受控 SDK 入口，索引交付不代表严格认知验证通过
 CHANGELOG.md[SN4T]: F:记录 1.1.0 证书兼容重载、二进制兼容与验收范围 | R:code:README.md | A:- | S:-
 LICENSE[SG3M]: F:声明 Apache 2.0 授权、分发条件和免责条款 | R:- | A:- | S:-
 README.md[SN7T]: F:提供HTTP三端安装、最小装配和宿主职责并链接AOCI与平台合同 | R:code:docs/功能与平台差异.md,code:docs/开发与验证.md | A:- | S:非2xx仍返回响应；默认验证证书，显式关闭仅作用于单个引擎，公开消费不等于设备业务验收
